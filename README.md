@@ -12,9 +12,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="portfolio/clean-repositories-dark.svg?v=359bade51662"><img src="portfolio/clean-repositories-light.svg?v=9d398e32f2df" width="100%" alt="All 11 repositories: ryoko-tweaker, Ryoko-visuals-1.21.11, Ryoko-CS2, rustbot, ryoko-website, kyleus-resources, kyleus-archive, no.peek-website-bio, kyleus-developer-bot, kyleus-dev-panel, kyleusdev"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="portfolio/activity-dark.svg?v=73c88c696880"><img src="portfolio/activity-light.svg?v=5281af467068" width="100%" alt="GitHub activity / 04"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="portfolio/activity-dark.svg?v=d3f458175def"><img src="portfolio/activity-light.svg?v=8e91259bd74e" width="100%" alt="GitHub activity / 04"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=2161d5dbfe7c"><img src="assets/streak-light.svg?v=e6a8857acdb2" width="100%" alt="Coding streak / 05"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=7addbcd6245e"><img src="assets/streak-light.svg?v=740a0bb7e306" width="100%" alt="Coding streak / 05"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg?v=f1cef2326f32"><img src="assets/wave-light.svg?v=d6260814e8b1" width="100%" alt=""></picture>
 
