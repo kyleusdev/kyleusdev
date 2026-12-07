@@ -1,5 +1,5 @@
 {
- "key": "ed230768",
+ "key": "893a580a",
  "stars": 0,
  "contributions": 555,
  "repos": 2,
@@ -89,9 +89,13 @@
    {
     "c": 0,
     "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -100,7 +104,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 6
  },
  "pins": [],
