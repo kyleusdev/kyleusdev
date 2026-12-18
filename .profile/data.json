@@ -1,5 +1,5 @@
 {
- "key": "cbb17aae",
+ "key": "1985246f",
  "stars": 0,
  "contributions": 561,
  "repos": 2,
@@ -109,9 +109,13 @@
    {
     "c": 0,
     "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
     "today": true
    },
-   null,
    null
   ]
  ],
