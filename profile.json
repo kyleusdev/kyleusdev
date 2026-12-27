@@ -22,7 +22,7 @@
   ],
   "hero": {
     "greeting": "",
-    "name": ".Kyleus✞",
+    "name": ".Kyleusвњћ",
     "subtitle": "a new prime?",
     "typing": true,
     "avatarShape": "cookie12",
@@ -70,6 +70,10 @@
           {
             "icon": "brand:typescript",
             "label": "TypeScript"
+          },
+          {
+            "icon": "brand:rust",
+            "label": "Rust"
           },
           {
             "icon": "code",
