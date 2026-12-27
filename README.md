@@ -13,22 +13,22 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=06cebdac4433">
-  <img src="assets/stack-light.svg?v=acf68d978ba9" width="100%" alt="Tech stack">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=rust-20261227">
+  <img src="assets/stack-light.svg?v=rust-20261227" width="100%" alt="Tech stack">
 </picture>
 
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="portfolio/clean-repositories-dark.svg?v=20261227">
-  <img src="portfolio/clean-repositories-light.svg?v=20261227" width="100%" alt="All 16 repositories and projects, including Sona and Rust Deck">
+  <source media="(prefers-color-scheme: dark)" srcset="portfolio/clean-repositories-dark.svg?v=repo16b-20261227">
+  <img src="portfolio/clean-repositories-light.svg?v=repo16b-20261227" width="100%" alt="All 16 repositories and projects, including Sona and Rust Deck">
 </picture>
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="portfolio/activity-dark.svg?v=ae4dabdf817a">
-  <img src="portfolio/activity-light.svg?v=1b058f7ffa3b" width="100%" alt="GitHub activity">
+  <source media="(prefers-color-scheme: dark)" srcset="portfolio/activity-dark.svg?v=repo16-20261227">
+  <img src="portfolio/activity-light.svg?v=repo16-20261227" width="100%" alt="GitHub activity">
 </picture>
 
 <picture>
