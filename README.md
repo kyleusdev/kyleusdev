@@ -20,8 +20,8 @@
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="portfolio/clean-repositories-dark.svg?v=359bade51662">
-  <img src="portfolio/clean-repositories-light.svg?v=9d398e32f2df" width="100%" alt="All 11 repositories: ryoko-tweaker, Ryoko-visuals-1.21.11, Ryoko-CS2, rustbot, ryoko-website, kyleus-resources, kyleus-archive, no.peek-website-bio, kyleus-developer-bot, kyleus-dev-panel, kyleusdev">
+  <source media="(prefers-color-scheme: dark)" srcset="portfolio/clean-repositories-dark.svg?v=20261227">
+  <img src="portfolio/clean-repositories-light.svg?v=20261227" width="100%" alt="All 16 repositories and projects, including Sona and Rust Deck">
 </picture>
 
 <div align="center">
