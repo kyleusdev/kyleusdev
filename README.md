@@ -13,8 +13,8 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-v2-dark.svg">
-  <img src="assets/stack-v2-light.svg" width="100%" alt="Tech stack">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-v3-dark.svg">
+  <img src="assets/stack-v3-light.svg" width="100%" alt="Tech stack">
 </picture>
 
 </div>
