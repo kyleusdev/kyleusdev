@@ -19,17 +19,10 @@
 
 </div>
 
----
-
-### Projects
-
-| Project | Description |
-|:--|:--|
-| [**Sona**](https://github.com/kyleusdev/sona) · Rust | Native Windows music player with synced lyrics, audio processing, EQ and listening rooms. |
-| [**Rust Deck**](https://github.com/kyleusdev/rust-deck) · Rust / TypeScript | Lightweight Stream Deck alternative for Windows with a touch interface and desktop controls. |
-| [**IconTint**](https://github.com/kyleusdev/IconTint) · Java | LSPosed module for customizing Samsung One UI icons. |
-| [**GitHub Pages**](https://github.com/kyleusdev/kyleusdev.github.io) · HTML | Personal project landing page and redirect for Sona. |
-| [**Resources**](https://github.com/kyleusdev/kyleus-resources) | Static artwork and assets. |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="portfolio/clean-repositories-dark.svg?v=359bade51662">
+  <img src="portfolio/clean-repositories-light.svg?v=9d398e32f2df" width="100%" alt="All 11 repositories: ryoko-tweaker, Ryoko-visuals-1.21.11, Ryoko-CS2, rustbot, ryoko-website, kyleus-resources, kyleus-archive, no.peek-website-bio, kyleus-developer-bot, kyleus-dev-panel, kyleusdev">
+</picture>
 
 <div align="center">
 
