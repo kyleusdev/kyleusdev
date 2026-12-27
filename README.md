@@ -13,22 +13,22 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=rust-20261227">
-  <img src="assets/stack-light.svg?v=rust-20261227" width="100%" alt="Tech stack">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-v2-dark.svg">
+  <img src="assets/stack-v2-light.svg" width="100%" alt="Tech stack">
 </picture>
 
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="portfolio/clean-repositories-dark.svg?v=repo16b-20261227">
-  <img src="portfolio/clean-repositories-light.svg?v=repo16b-20261227" width="100%" alt="All 16 repositories and projects, including Sona and Rust Deck">
+  <source media="(prefers-color-scheme: dark)" srcset="portfolio/repositories-v2-dark.svg">
+  <img src="portfolio/repositories-v2-light.svg" width="100%" alt="All 16 repositories and projects, including Sona and Rust Deck">
 </picture>
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="portfolio/activity-dark.svg?v=repo16-20261227">
-  <img src="portfolio/activity-light.svg?v=repo16-20261227" width="100%" alt="GitHub activity">
+  <source media="(prefers-color-scheme: dark)" srcset="portfolio/activity-v2-dark.svg">
+  <img src="portfolio/activity-v2-light.svg" width="100%" alt="GitHub activity">
 </picture>
 
 <picture>
