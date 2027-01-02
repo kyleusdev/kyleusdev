@@ -17,23 +17,14 @@
   <img src="assets/stack-icons-light.svg?v=rust-icons-20261227" width="100%" alt="Tech stack">
 </picture>
 
-</div>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="portfolio/repositories-v2-dark.svg">
-  <img src="portfolio/repositories-v2-light.svg" width="100%" alt="All 16 repositories and projects, including Sona and Rust Deck">
-</picture>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="portfolio/activity-v2-dark.svg">
-  <img src="portfolio/activity-v2-light.svg" width="100%" alt="GitHub activity">
+  <source media="(prefers-color-scheme: dark)" srcset="portfolio/activity-v2-dark.svg?v=5fcbf8001e53">
+  <img src="portfolio/activity-v2-light.svg?v=0ec7c8bf25c2" width="100%" alt="GitHub activity">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=2281631b3ede">
-  <img src="assets/streak-light.svg?v=f61dc5823dc9" width="100%" alt="Coding streak">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=1f556a5dd251">
+  <img src="assets/streak-light.svg?v=7f43c2be0b53" width="100%" alt="Coding streak">
 </picture>
 
 <picture>
