@@ -1,17 +1,29 @@
 {
- "key": "9a569c6a",
+ "key": "e0d6dbfe",
  "stars": 0,
- "contributions": 584,
- "repos": 6,
+ "contributions": 464,
+ "repos": 10,
  "followers": 0,
  "languages": [
   [
+   "C++",
+   3301645
+  ],
+  [
    "Rust",
-   962847
+   3172002
+  ],
+  [
+   "C#",
+   1868904
+  ],
+  [
+   "Kotlin",
+   756878
   ],
   [
    "TypeScript",
-   297045
+   582134
   ],
   [
    "Java",
@@ -19,15 +31,7 @@
   ],
   [
    "JavaScript",
-   10343
-  ],
-  [
-   "CSS",
-   2903
-  ],
-  [
-   "HTML",
-   1278
+   82998
   ]
  ],
  "days": [
@@ -107,41 +111,153 @@
   ],
   [
    {
-    "c": 1,
+    "c": 44,
     "day": 27,
-    "today": true
+    "today": false
    },
-   null,
-   null,
-   null,
-   null,
-   null,
-   null
+   {
+    "c": 4,
+    "day": 28,
+    "today": false
+   },
+   {
+    "c": 16,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 31,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 2,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 4,
-  "longest": 6
+  "current": 10,
+  "longest": 10
  },
- "pins": [],
- "all": [
+ "pins": [
   {
    "name": "sona",
    "url": "https://github.com/kyleusdev/sona",
-   "text": "Native Windows music player in Rust (iced) with YouTube Music, SoundCloud, Spotify matching, synced lyrics, 10-band EQ, and Cloudflare Listen Together rooms",
+   "text": "Zero-WebView native Windows music player in Rust (iced) — 64-bit DSP & Lossless audio, word-synced lyrics, customizable themes & seek bars, 10-band EQ, and Listen Together rooms",
    "fork": false,
    "stars": 0,
    "language": "Rust",
+   "topics": [
+    "audio-player",
+    "desktop-app",
+    "equalizer",
+    "iced",
+    "music-player",
+    "open-source",
+    "rust",
+    "soundcloud",
+    "synced-lyrics",
+    "wasapi"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "Ryoko-CS2",
+   "url": "https://github.com/kyleusdev/Ryoko-CS2",
+   "text": "External crosshairs, monochrome HUD overlays and config backups for Counter-Strike 2.",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
    "topics": []
+  },
+  {
+   "name": "Ryoko-Rust",
+   "url": "https://github.com/kyleusdev/Ryoko-Rust",
+   "text": "Open-source Rust config manager, reversible Windows tweaker, and desktop toolkit for Windows 10 & 11",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": [
+    "csharp",
+    "dotnet",
+    "open-source",
+    "optimization",
+    "rust",
+    "tweaker",
+    "windows",
+    "wpf"
+   ]
+  },
+  {
+   "name": "BassEQ",
+   "url": "https://github.com/kyleusdev/BassEQ",
+   "text": "BassEQ — minimalist bass boost equalizer and master volume controller for Windows (.NET 10 WPF + WebView2 + NAudio)",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "kyleusdev.github.io",
+   "url": "https://github.com/kyleusdev/kyleusdev.github.io",
+   "text": "Root GitHub Pages host and redirect for Sona",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "sona",
+   "url": "https://github.com/kyleusdev/sona",
+   "text": "Zero-WebView native Windows music player in Rust (iced) — 64-bit DSP & Lossless audio, word-synced lyrics, customizable themes & seek bars, 10-band EQ, and Listen Together rooms",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": [
+    "audio-player",
+    "desktop-app",
+    "equalizer",
+    "iced",
+    "music-player",
+    "open-source",
+    "rust",
+    "soundcloud",
+    "synced-lyrics",
+    "wasapi"
+   ]
   },
   {
    "name": "rust-deck",
    "url": "https://github.com/kyleusdev/rust-deck",
-   "text": "Ultra-lightweight self-hosted Windows Stream Deck daemon in Rust with embedded React PWA & 3-pane Host Studio",
+   "text": "Zero-Electron 3.67 MB single-binary Stream Deck alternative for Windows in Rust — embedded touch PWA, 3-pane Host Studio, WASAPI per-app mixer, Discord IPC, telemetry & AI monitors",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
-   "topics": []
+   "topics": [
+    "ai-agents",
+    "axum",
+    "discord-rpc",
+    "macro-pad",
+    "open-source",
+    "pwa",
+    "rust",
+    "self-hosted",
+    "stream-deck",
+    "wasapi"
+   ]
   },
   {
    "name": "IconTint",
