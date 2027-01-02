@@ -8,7 +8,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=aa492e2732ff"><img src="assets/stack-light.svg?v=17d3585763bd" width="100%" alt="Tech stack / 02"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=94fa8d65ba9d"><img src="assets/stats-light.svg?v=0f1670c237a2" width="100%" alt="GitHub activity / 03"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=5849a34038a4"><img src="assets/stats-light.svg?v=1e20e59e39e1" width="100%" alt="GitHub activity / 03"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=d2e9476f6740"><img src="assets/streak-light.svg?v=4866d2b85d6d" width="100%" alt="Coding streak / 04"></picture>
 
