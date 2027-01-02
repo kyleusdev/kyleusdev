@@ -2,7 +2,7 @@ name: Expressive Profile
 
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "17 */3 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -25,9 +25,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Fetch pinned Expressive renderer
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: metawka/expressive-profile
           ref: f852b8a36dc83923d374b2bcba03652338000049
@@ -49,8 +49,32 @@ jobs:
           source = source.replace('alt:g2({brand:{}},s)', 'alt:(' + JSON.stringify(labels) + ')[s.url]??s.icon.replace("brand:","")');
           writeFileSync(file, source);
           NODE
-          node .expressive-renderer/action/render.mjs
-          node portfolio/full-stats.mjs
+
+          output=""
+          ok=0
+          for delay in 0 5 15; do
+            if [ "$delay" -gt 0 ]; then
+              sleep "$delay"
+            fi
+            if output="$(node .expressive-renderer/action/render.mjs)"; then
+              ok=1
+              break
+            fi
+          done
+          rm -rf .expressive-renderer
+
+          if [ "$ok" -ne 1 ]; then
+            if [ "${{ github.event_name }}" = "schedule" ]; then
+              echo "::warning::Expressive renderer failed transiently on schedule; skipping this cycle."
+              exit 0
+            fi
+            exit 1
+          fi
+
+          printf '%s\n' "$output"
+          if [ "$output" != "no changes" ]; then
+            node portfolio/full-stats.mjs
+          fi
         env:
           GITHUB_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || github.token }}
       - name: Commit profile
@@ -58,4 +82,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A -- README.md assets .profile
-          git diff --cached --quiet || (git commit -m "chore: refresh expressive profile" && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh expressive profile"
+            git push || (git pull --rebase origin main && git push)
+          fi
